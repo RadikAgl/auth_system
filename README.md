@@ -1,4 +1,4 @@
-## DRF + JWT + RBAC (own/any scope)
+## Система аутентификации (DRF + JWT + RBAC)
 
 ### Запуск:
 - python -m venv .venv && source .venv/bin/activate
@@ -15,4 +15,5 @@
 - POST /auth/logout {refresh?}
 - GET/PATCH/DELETE /auth/me
 - Admin (роль admin): /admin/roles, /admin/resources, /admin/actions, /admin/permissions (+ assign/unassign)
+
 - Mock: /documents, /documents/{id}
